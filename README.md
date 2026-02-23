@@ -32,9 +32,7 @@ cd back-end
 npm install  
 
 Create a `.env` file and add:
-
-DBURL = mongodb://127.0.0.1:27017/studentDB
-PORT = 8000 
+Read and use .env.example
 
 Run backend:
 
