@@ -22,6 +22,7 @@ export default function Liststudent() {
                 
                  await axios.delete(`http://localhost:8000/api/student/delete/${id}`);
                 setStudents(students.filter((p) => p._id !== id));
+                alert("Student deleted successfully!!");
             } catch (err) {
                 console.log("Error", err)
             }
