@@ -72,7 +72,7 @@ export default function Addstudent() {
             })
         } catch (err) {
             console.log(err);
-            alert("Please fill the details then click submit!!");
+            alert("This student roll number already exist! Please enter unique roll number");
             
         }
       
